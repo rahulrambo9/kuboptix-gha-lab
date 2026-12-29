@@ -1,0 +1,14 @@
+name: CI demo
+on: [push]
+
+jobs:
+  run-shell-cmd:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo String
+        run: echo "Hello Rahul Avhad you first workflow executed....."
+      - name: Mutli line Command
+        run: |
+          node -v
+          npm -v 
+          kubectl -v  
