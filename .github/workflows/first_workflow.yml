@@ -10,5 +10,5 @@ jobs:
       - name: Mutli line Command
         run: |
           node -v
-          npm -v 
-          kubectl -v  
+          npm -v
+          kubectl version --client
